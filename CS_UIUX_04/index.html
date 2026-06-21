@@ -1,1 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AVN-Shop | Admire Stylish Dresses & Looks</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">AVN-Shop</div>
+            
+            <nav class="nav-links">
+                <a href="#" class="active">Home</a>
+                <a href="#">Shop</a>
+                <a href="#">Blog</a>
+                <a href="#">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="search-wrapper">
+                    <input type="text" id="searchInput" placeholder="Search products..." oninput="executeSearch()">
+                    <i class="fa-solid fa-magnifying-glass search-trigger"></i>
+                </div>
+                <i class="fa-solid fa-heart action-icon"></i>
+                <div class="cart-trigger">
+                    <i class="fa-solid fa-bag-shopping action-icon"></i>
+                    <span id="cartCount" class="cart-indicator">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-banner">
+        <div class="hero-content">
+            <h1>Admire Stylish<br>Dresses & Looks</h1>
+            <p>If you wanted to build a business related to offer customizable outfit advice, we needed to understand people's fashion tastes.</p>
+            <button class="btn-outline">Show More</button>
+        </div>
+        <div class="hero-image-pane">
+            <div class="model-avatar-fallback">✨ Fashion Focus</div>
+        </div>
+    </section>
+
+    <main class="storefront-container">
+
+        <section class="categories-matrix">
+            <div class="cat-card large" style="background-color: #bfaea3;" onclick="filterCollection('women')">
+                <div class="cat-info">
+                    <h3>Women Collection</h3>
+                    <span>Spring 2026</span>
+                </div>
+            </div>
+            
+            <div class="cat-right-column">
+                <div class="cat-card row-item" style="background-color: #eae6df;" onclick="filterCollection('bestsellers')">
+                    <div class="cat-info">
+                        <h3>Bestsellers</h3>
+                        <span>24 items</span>
+                    </div>
+                </div>
+                <div class="cat-split-row">
+                    <div class="cat-card" style="background-color: #c9b0be;" onclick="filterCollection('dresses')">
+                        <div class="cat-info"><h3>Dresses</h3></div>
+                    </div>
+                    <div class="cat-card" style="background-color: #d1bfa7;" onclick="filterCollection('jackets')">
+                        <div class="cat-info"><h3>Denim Jackets</h3></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="brand-strip">
+            <div class="brand-item"><span>Louis Vuitton</span></div>
+            <div class="brand-item"><span>Dolce & Gabbana</span></div>
+            <div class="brand-item"><span>Gucci</span></div>
+            <div class="brand-item"><span>Dries van Noten</span></div>
+        </section>
+
+        <section class="catalog-section">
+            <div class="catalog-header">
+                <h2>You may like</h2>
+                <div class="category-filters">
+                    <button class="filter-tag active" id="tag-all" onclick="filterCatalogByTag('all')">All Products</button>
+                    <button class="filter-tag" id="tag-gucci" onclick="filterCatalogByTag('gucci')">Gucci</button>
+                    <button class="filter-tag" id="tag-valentino" onclick="filterCatalogByTag('valentino')">Valentino</button>
+                    <button class="filter-tag" id="tag-givenchy" onclick="filterCatalogByTag('givenchy')">Givenchy</button>
+                </div>
+            </div>
+
+            <div class="products-grid" id="catalogGrid">
+                </div>
+        </section>
+
+    </main>
+
+    <footer class="store-footer">
+        <p>&copy; 2026 B-Shop E-commerce Portal. Built for performance and high usability.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
